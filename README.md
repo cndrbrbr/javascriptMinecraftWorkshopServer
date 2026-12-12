@@ -7,7 +7,7 @@ Ein vollständiger, selbst enthaltener Server-Stack zum Lehren von JavaScript-Pr
 | Container | Aufgabe |
 |---|---|
 | **caddy** | HTTPS-Reverse-Proxy, holt TLS-Zertifikat automatisch von Let's Encrypt |
-| **spigot** | Spigot 26.3 (GraalVM JDK 25) mit [script4kids](https://github.com/cndrbrbr/script4kids)-, [cavecompass](https://github.com/cndrbrbr/cavecompass)-, [geomaptools](https://github.com/cndrbrbr/geomaptools)- und [PrometheusExporter](https://github.com/sladkoff/minecraft-prometheus-exporter)-Plugin |
+| **spigot** | Spigot 26.4 (GraalVM JDK 25) mit [script4kids](https://github.com/cndrbrbr/script4kids)-, [cavecompass](https://github.com/cndrbrbr/cavecompass)-, [geomaptools](https://github.com/cndrbrbr/geomaptools)- und [PrometheusExporter](https://github.com/sladkoff/minecraft-prometheus-exporter)-Plugin |
 | **webscriptcraft** | [Web-IDE](https://github.com/cndrbrbr/webscriptcraft) zum Schreiben und Visualisieren von Skripten |
 | **homepage** | Workshop-Homepage sowie Blockly- und JavaScript-Kurs, ausgeliefert per nginx |
 
@@ -171,9 +171,9 @@ steht als `ARG` oben in `spigot/Dockerfile`:
 
 | ARG | Plugin | Release-Tag |
 |---|---|---|
-| `JSMN_VERSION` | script4kids | `v<version>-mc<MC_VERSION>`, z. B. `v1.1.0-mc26.3` |
-| `CAVECOMPASS_VERSION` | cavecompass | `v<version>-mc<MC_VERSION>`, z. B. `v0.10.1-mc26.3` |
-| `GEOMAPTOOLS_VERSION` | geomaptools | `v<version>-mc<MC_VERSION>`, z. B. `v4.37-mc26.3` |
+| `JSMN_VERSION` | script4kids | `v<version>-mc<MC_VERSION>`, z. B. `v1.1.0-mc26.4` |
+| `CAVECOMPASS_VERSION` | cavecompass | `v<version>-mc<MC_VERSION>`, z. B. `v0.10.1-mc26.4` |
+| `GEOMAPTOOLS_VERSION` | geomaptools | `v<version>-mc<MC_VERSION>`, z. B. `v4.37-mc26.4` |
 | `PROMETHEUS_EXPORTER_VERSION` | PrometheusExporter | `v<version>` |
 
 Für ein Update die Version dort hochsetzen und das Image neu bauen. Alte JARs von script4kids,
@@ -267,7 +267,7 @@ spigot/
   whitelist.json                Whitelist (beim 1. Start auf Volume kopiert)
   eula.txt                      EULA-Akzeptanz
 spigot/ (Volume: minecraft_data)
-  spigot-26.3.jar               Beim ersten Start via BuildTools gebaut
+  spigot-26.4.jar               Beim ersten Start via BuildTools gebaut
   data/cfg/                     server.properties, bukkit.yml, spigot.yml, ...
   data/plugins/                 Plugin-JARs und Plugin-Daten
   data/worlds/                  Weltdaten

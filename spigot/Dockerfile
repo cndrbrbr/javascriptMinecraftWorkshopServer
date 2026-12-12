@@ -12,7 +12,7 @@
 FROM debian:trixie-slim
 
 # Minecraft/Spigot version. Plugin release JARs below are picked to match it.
-ARG MC_VERSION=26.3
+ARG MC_VERSION=26.4
 
 # Plugin versions (GitHub release tags).
 # script4kids (jsmn), cavecompass and geomaptools publish one release per

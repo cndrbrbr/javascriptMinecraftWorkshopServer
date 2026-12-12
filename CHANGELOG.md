@@ -1,5 +1,23 @@
 # Changelog
 
+## 2026-12-12
+
+### Changed: Spigot 26.3 → 26.4
+
+**`spigot/Dockerfile`** — `MC_VERSION=26.4`. The image now downloads the
+26.4 builds of the bundled plugins: script4kids `v1.1.0-mc26.4`
+(`jsmn-1.1.0-mc26.4.jar`), cavecompass `v0.10.1-mc26.4`, geomaptools
+`v4.37-mc26.4` (`api-version: 26.4`, plugin code unchanged).
+
+**`spigot/entrypoint.sh`** — fallback `SPIGOT_VERSION` 26.4.
+
+Worlds are upgraded to 26.4 on the first start and cannot be opened by 26.3
+afterwards – back up the `minecraft_data` volume first. Clients need 26.4
+unless ViaBackwards is installed. Manually installed plugins in the volume
+were checked on Spigot 26.4: WorldEdit 7.4.6, WorldGuard 7.0.21 and
+ProtectionStones 2.10.6 load and work (console test); BlueMap needs ≥ 5.31.
+
+---
 ## 2026-10-17
 
 ### Fixed: nightly backups failed since the Spigot 26.3 image

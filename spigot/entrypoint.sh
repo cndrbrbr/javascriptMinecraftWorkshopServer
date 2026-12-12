@@ -2,7 +2,7 @@
 set -e
 
 # Set by the Dockerfile (ARG MC_VERSION); fallback for running outside the image
-SPIGOT_VERSION="${SPIGOT_VERSION:-26.3}"
+SPIGOT_VERSION="${SPIGOT_VERSION:-26.4}"
 SPIGOT_JAR="/server/spigot-${SPIGOT_VERSION}.jar"
 
 # ── Build Spigot if not on volume ────────────────────────────

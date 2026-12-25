@@ -1,5 +1,19 @@
 # Changelog
 
+## 2026-12-25
+
+### Changed: Spigot 26.4 → 26.4.1
+
+**`spigot/Dockerfile`** — new `ARG SPIGOT_VERSION=26.4.1`, separate from
+`MC_VERSION` (still 26.4: the bundled plugin releases are tagged `-mc26.4`).
+26.4.1 clients could not join the 26.4 server: the login key exchange fails
+with "Signature mismatch, potential tampering detected!" → `Protocol error`
+(same protocol number, so ViaVersion does not help).
+
+**`spigot/entrypoint.sh`** — fallback `SPIGOT_VERSION` 26.4.1.
+
+---
+
 ## 2026-12-12
 
 ### Changed: Spigot 26.3 → 26.4

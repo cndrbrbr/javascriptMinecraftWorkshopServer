@@ -13,6 +13,9 @@ FROM debian:trixie-slim
 
 # Minecraft/Spigot version. Plugin release JARs below are picked to match it.
 ARG MC_VERSION=26.4
+# Spigot server version. Can be a patch release of MC_VERSION (the plugin
+# release JARs are tagged per minor version, e.g. -mc26.4).
+ARG SPIGOT_VERSION=26.4.1
 
 # Plugin versions (GitHub release tags).
 # script4kids (jsmn), cavecompass and geomaptools publish one release per
@@ -38,7 +41,7 @@ RUN curl -fsSL \
     mv "$(find /opt -maxdepth 1 -name 'graalvm-community-openjdk-*' -type d)" /opt/graalvm
 ENV JAVA_HOME=/opt/graalvm
 ENV PATH=$JAVA_HOME/bin:$PATH
-ENV SPIGOT_VERSION=${MC_VERSION}
+ENV SPIGOT_VERSION=${SPIGOT_VERSION}
 
 # Pre-download BuildTools so the container doesn't need internet at startup
 RUN mkdir -p /buildtools && \

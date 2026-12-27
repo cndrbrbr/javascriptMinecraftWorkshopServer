@@ -2,6 +2,12 @@
 
 ## 2026-12-27
 
+### Changed: script4kids v1.1.0-mc26.4.1 → v1.2.0-mc26.4.1
+
+**`spigot/Dockerfile`** — `JSMN_VERSION` 1.1.0 → 1.2.0. The new release adds
+script parameters (`/runscript name arg1 arg2 …`), `drone.sign(...)` and the
+example script `twintowerXL.js`.
+
 ### Changed: script4kids v1.1.0-mc26.4 → v1.1.0-mc26.4.1
 
 **`spigot/Dockerfile`** — new `ARG JSMN_MC_VERSION=26.4.1`, separate from

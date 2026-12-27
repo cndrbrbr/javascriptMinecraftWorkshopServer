@@ -1,5 +1,15 @@
 # Changelog
 
+## 2026-12-27
+
+### Changed: script4kids v1.1.0-mc26.4 → v1.1.0-mc26.4.1
+
+**`spigot/Dockerfile`** — new `ARG JSMN_MC_VERSION=26.4.1`, separate from
+`MC_VERSION` (still 26.4 for cavecompass and geomaptools). The new release is
+built for Minecraft 26.4.1 and adds `drone.flowerMeadow(width, depth)`.
+
+---
+
 ## 2026-12-25
 
 ### Changed: Spigot 26.4 → 26.4.1

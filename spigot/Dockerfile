@@ -50,10 +50,14 @@ RUN mkdir -p /buildtools && \
 
 WORKDIR /server-base
 
+# script4kids has its own build for the patch release (v1.1.0-mc26.4.1), the
+# other plugins do not. Declared here so a bump only rebuilds the plugin layer.
+ARG JSMN_MC_VERSION=26.4.1
+
 # Plugin JARs
 RUN mkdir -p plugins && cd plugins && \
-    curl -fsSL -o "jsmn-${JSMN_VERSION}-mc${MC_VERSION}.jar" \
-        "https://github.com/cndrbrbr/script4kids/releases/download/v${JSMN_VERSION}-mc${MC_VERSION}/jsmn-${JSMN_VERSION}-mc${MC_VERSION}.jar" && \
+    curl -fsSL -o "jsmn-${JSMN_VERSION}-mc${JSMN_MC_VERSION}.jar" \
+        "https://github.com/cndrbrbr/script4kids/releases/download/v${JSMN_VERSION}-mc${JSMN_MC_VERSION}/jsmn-${JSMN_VERSION}-mc${JSMN_MC_VERSION}.jar" && \
     curl -fsSL -o "CaveCompass-${CAVECOMPASS_VERSION}-mc${MC_VERSION}.jar" \
         "https://github.com/cndrbrbr/cavecompass/releases/download/v${CAVECOMPASS_VERSION}-mc${MC_VERSION}/CaveCompass-${CAVECOMPASS_VERSION}-mc${MC_VERSION}.jar" && \
     curl -fsSL -o "geomaptools-${GEOMAPTOOLS_VERSION}-mc${MC_VERSION}.jar" \

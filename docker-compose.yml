@@ -37,7 +37,7 @@ services:
       MC_MAXPLAYERS: "30"
       MC_PORT: "25565"
       MC_MEM_MIN: "512M"
-      MC_MEM_MAX: "2G"
+      MC_MEM_MAX: "4G"
       FORCE_BUILD: "false"
     volumes:
       - minecraft_data:/server  # world data, plugin config, player scripts
